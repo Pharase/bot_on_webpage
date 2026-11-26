@@ -1,0 +1,7 @@
+# real participant names stay local; copy usernames.example.txt to usernames.txt
+tests/data/usernames.txt
+# generated screenshots
+tmp/
+node_modules/
+test-results/
+playwright-report/

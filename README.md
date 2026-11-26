@@ -81,7 +81,7 @@ project/
 │   |       └─ sample_A.png
 |   |
 |   ├─ data/
-|   |   └─ usernames.txt
+|   |   └─ usernames.example.txt   (copy to usernames.txt, which is git-ignored)
 |   |
 |   ├─ specs/
 |   |   └─ canvas-quiz.spec.ts
@@ -106,6 +106,8 @@ project/
 ---
 
 ## Running the Test
+
+Copy `tests/data/usernames.example.txt` to `tests/data/usernames.txt` and put one name per line (this file is git-ignored).
 
 Install dependencies:
 
